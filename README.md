@@ -32,11 +32,11 @@
 **Sistemas**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Ubuntu-0D1117?style=for-the-badge&logo=ubuntu&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Debian-0D1117?style=for-the-badge&logo=debian&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Proxmox-0D1117?style=for-the-badge&logo=proxmox&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Windows_Server-0D1117?style=for-the-badge&logo=windows&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Linux-1E293B?style=for-the-badge&logo=linux&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Ubuntu-1E293B?style=for-the-badge&logo=ubuntu&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Debian-1E293B?style=for-the-badge&logo=debian&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Proxmox-1E293B?style=for-the-badge&logo=proxmox&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Windows_Server-1E293B?style=for-the-badge" />
 </p>
 
 **Containers / Orquestração**
@@ -60,20 +60,20 @@
 **Redes**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/pfSense-0D1117?style=for-the-badge&logo=pfsense&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/WireGuard-0D1117?style=for-the-badge&logo=wireguard&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/VLAN-0D1117?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/DNS-0D1117?style=for-the-badge&logo=cloudflare&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Nginx-0D1117?style=for-the-badge&logo=nginx&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Traefik-0D1117?style=for-the-badge&logo=traefikproxy&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/HAProxy-0D1117?style=for-the-badge&logo=haproxy&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/pfSense-1E293B?style=for-the-badge&logo=pfsense&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/WireGuard-1E293B?style=for-the-badge&logo=wireguard&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/VLAN-1E293B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DNS-1E293B?style=for-the-badge&logo=cloudflare&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Nginx-1E293B?style=for-the-badge&logo=nginx&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Traefik-1E293B?style=for-the-badge&logo=traefikproxy&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/HAProxy-1E293B?style=for-the-badge&logo=haproxy&logoColor=22D3EE" />
 </p>
 
 **Cloud**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AWS-1F6FEB?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure_(básico)-1F6FEB?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-1F6FEB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Azure_(básico)-1F6FEB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cloudflare-1F6FEB?style=for-the-badge&logo=cloudflare&logoColor=white" />
 </p>
 
@@ -82,16 +82,16 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Grafana-0E7490?style=for-the-badge&logo=grafana&logoColor=white" />
   <img src="https://img.shields.io/badge/Prometheus-0E7490?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zabbix-0E7490?style=for-the-badge&logo=zabbix&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zabbix-0E7490?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Uptime_Kuma-0E7490?style=for-the-badge&logo=uptimekuma&logoColor=white" />
 </p>
 
 **Backup**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Restic-0D1117?style=for-the-badge&logo=restic&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Borg-0D1117?style=for-the-badge&logo=borgbackup&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Veeam-0D1117?style=for-the-badge&logo=veeam&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Restic-1E293B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Borg-1E293B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Veeam-1E293B?style=for-the-badge" />
 </p>
 
 ---
@@ -101,10 +101,6 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=luisgustavo2022&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=1F6FEB&text_color=C9D1D9&locale=pt-br" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=luisgustavo2022&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=1F6FEB&currStreakLabel=22D3EE&locale=pt_BR" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=luisgustavo2022&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies" />
 </p>
 
 ---
@@ -123,15 +119,15 @@
 <p align="left">
   <img src="https://img.shields.io/badge/RHCSA-1F6FEB?style=for-the-badge&logo=redhat&logoColor=white" />
   <img src="https://img.shields.io/badge/CKA-1F6FEB?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_SAA-1F6FEB?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_SAA-1F6FEB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Terraform_Associate-1F6FEB?style=for-the-badge&logo=terraform&logoColor=white" />
 </p>
 
 **Certificações**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/ITIL_4_Foundation-0D1117?style=for-the-badge&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Ubiquiti-0D1117?style=for-the-badge&logo=ubiquiti&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/ITIL_4_Foundation-1E293B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ubiquiti-1E293B?style=for-the-badge&logo=ubiquiti&logoColor=22D3EE" />
 </p>
 
 ---
@@ -139,7 +135,7 @@
 ### `~/contato`
 
 <p align="left">
-  <a href="https://www.instagram.com/gustav0.luis/" target="_blank"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=22D3EE" /></a>
+  <a href="https://www.instagram.com/gustav0.luis/" target="_blank"><img src="https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=22D3EE" /></a>
   <a href="https://www.linkedin.com/in/luis-gustavo-ferreira-freire-45805822b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-1F6FEB?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:holyfreire@gmail.com"><img src="https://img.shields.io/badge/Gmail-0E7490?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
