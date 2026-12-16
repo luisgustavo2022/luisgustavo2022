@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-label="Tarefa manual detectada, automatizando">
+<defs><clipPath id="c"><rect width="900" height="70"/></clipPath></defs>
+<style>text{font-family:'Courier New',Consolas,monospace}.m{font-size:16px;fill:#ff2b2b;letter-spacing:3px;animation:s 16s linear infinite}@keyframes s{from{transform:translateX(0)}to{transform:translateX(-600px)}}.bl{animation:b 1s infinite steps(1)}@keyframes b{50%{opacity:0}}</style>
+<rect width="900" height="70" fill="#0a0a0c" rx="6"/>
+<path d="M0 1H900M0 69H900" stroke="#ff2b2b" stroke-opacity=".7"/>
+<g clip-path="url(#c)"><text class="m" y="29">TAREFA MANUAL DETECTADA → AUTOMATIZANDO → TAREFA MANUAL DETECTADA → AUTOMATIZANDO → TAREFA MANUAL DETECTADA → AUTOMATIZANDO → TAREFA MANUAL DETECTADA → AUTOMATIZANDO →</text></g>
+<text x="450" y="55" text-anchor="middle" font-size="12" fill="#9aa0a6" letter-spacing="3">FIM DA TRANSMISSÃO <tspan class="bl" fill="#ff2b2b">█</tspan></text>
+</svg>
