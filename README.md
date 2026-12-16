@@ -26,11 +26,9 @@ Formado em **ADS (La Salle)**, pós em **Governança de TI, Segurança Digital e
 
 ## ▸ MISSÕES EM ANDAMENTO
 
-| Módulo | Função |
-|---|---|
-| [**Scripts-Zabbix**](https://github.com/luisgustavo2022/Scripts-Zabbix) | Scripts em Python para o Zabbix |
-| [**Gerador de Certificados TETO**](https://github.com/luisgustavo2022/Gerador-de-Certificados-de-participa-o-TEto) | App Windows em Python que gera e envia certificados de voluntariado a partir de planilha |
-| [**SSAG**](https://github.com/luisgustavo2022/SSAG) | Gestão de patrimônio de grupo escoteiro |
+<a href="https://github.com/luisgustavo2022/Scripts-Zabbix"><img src="https://raw.githubusercontent.com/luisgustavo2022/luisgustavo2022/principal/assets/mission01.svg" width="100%" alt="Scripts-Zabbix"/></a>
+<a href="https://github.com/luisgustavo2022/Gerador-de-Certificados-de-participa-o-TEto"><img src="https://raw.githubusercontent.com/luisgustavo2022/luisgustavo2022/principal/assets/mission02.svg" width="100%" alt="Gerador de Certificados TETO"/></a>
+<a href="https://github.com/luisgustavo2022/SSAG"><img src="https://raw.githubusercontent.com/luisgustavo2022/luisgustavo2022/principal/assets/mission03.svg" width="100%" alt="SSAG"/></a>
 
 <img src="https://raw.githubusercontent.com/luisgustavo2022/luisgustavo2022/principal/assets/divider.svg" width="100%" alt=""/>
 
