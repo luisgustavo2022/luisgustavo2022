@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Luis Freire - SysAdmin, Infraestrutura e Automação">
+<defs>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ff2b2b" stroke-opacity="0.07"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity="0.35"/></pattern>
+<radialGradient id="eye"><stop offset="0" stop-color="#fff"/><stop offset="0.25" stop-color="#ff5a5a"/><stop offset="1" stop-color="#7a0000" stop-opacity="0"/></radialGradient>
+<linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#ff2b2b" stop-opacity="0"/><stop offset="1" stop-color="#ff2b2b" stop-opacity="0.35"/></linearGradient>
+<clipPath id="c"><rect width="900" height="270" rx="6"/></clipPath>
+</defs>
+<style>
+text{font-family:'Courier New',Consolas,monospace}
+.t{font-size:60px;font-weight:700;letter-spacing:4px}
+.g1{fill:#ff2b2b;animation:g1 4s infinite steps(1)}
+.g2{fill:#22d3ee;animation:g2 4s infinite steps(1)}
+@keyframes g1{0%,86%,100%{transform:translate(0,0)}87%{transform:translate(-5px,1px)}89%{transform:translate(4px,-1px)}91%{transform:translate(0,0)}}
+@keyframes g2{0%,86%,100%{transform:translate(0,0)}87%{transform:translate(5px,-1px)}89%{transform:translate(-4px,1px)}91%{transform:translate(0,0)}}
+.sub{font-size:17px;fill:#ff2b2b;letter-spacing:3px}
+.b{font-size:13px;fill:#9aa0a6;opacity:0;animation:boot 9s infinite}
+.b2{animation-delay:.9s}.b3{animation-delay:1.8s}.b4{animation-delay:2.7s}
+@keyframes boot{0%{opacity:0}4%,88%{opacity:1}96%,100%{opacity:0}}
+.ok{fill:#4ade80}
+.blink{animation:bl 1s infinite steps(1)}
+@keyframes bl{50%{opacity:0}}
+.sw{animation:sw 5s linear infinite}
+@keyframes sw{0%{transform:translateX(-120px)}100%{transform:translateX(900px)}}
+.pulse{transform-origin:110px 135px;animation:pu 2s ease-in-out infinite}
+@keyframes pu{0%,100%{transform:scale(.85);opacity:.8}50%{transform:scale(1.1);opacity:1}}
+.ring{transform-origin:110px 135px;animation:rot 8s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+</style>
+<g clip-path="url(#c)">
+<rect width="900" height="270" fill="#0a0a0c"/>
+<rect width="900" height="270" fill="url(#grid)"/>
+<rect class="sw" y="0" width="120" height="270" fill="url(#sweep)"/>
+<g class="ring"><circle cx="110" cy="135" r="62" fill="none" stroke="#ff2b2b" stroke-width="2" stroke-dasharray="14 10"/></g>
+<circle cx="110" cy="135" r="48" fill="none" stroke="#ff2b2b" stroke-opacity=".5"/>
+<circle class="pulse" cx="110" cy="135" r="40" fill="url(#eye)"/>
+<circle cx="110" cy="135" r="9" fill="#fff"/>
+<path d="M30 135H48M172 135H190M110 55V73M110 197V215" stroke="#ff2b2b" stroke-width="2"/>
+<text class="t g2" x="222" y="140">LUIS FREIRE</text>
+<text class="t g1" x="222" y="140">LUIS FREIRE</text>
+<text class="t" x="222" y="140" fill="#fff">LUIS FREIRE</text>
+<text class="sub" x="224" y="172">SYSADMIN // INFRAESTRUTURA // AUTOMAÇÃO</text>
+<text class="b" x="224" y="203">&gt; automacao.init ........................ <tspan class="ok">[OK]</tspan></text>
+<text class="b b2" x="224" y="221">&gt; monitoramento.start ................... <tspan class="ok">[OK]</tspan></text>
+<text class="b b3" x="224" y="239">&gt; tarefas_manuais --eliminar ............ <tspan class="ok">[OK]</tspan></text>
+<text class="b b4" x="224" y="257">&gt; maquinas.assumindo_o_trabalho_repetitivo</text>
+<text x="880" y="34" text-anchor="end" font-size="13" fill="#ff2b2b" letter-spacing="2"><tspan class="blink">●</tspan> SISTEMA ONLINE</text>
+<path d="M14 40V14H40M860 14H886V40M14 230V256H40M860 256H886V230" fill="none" stroke="#ff2b2b" stroke-width="2"/>
+<rect width="900" height="270" fill="url(#scan)"/>
+</g>
+</svg>
