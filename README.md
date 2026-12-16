@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Luis%20Gustavo%20Freire&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SysAdmin%20%7C%20Infraestrutura%20%7C%20Automa%C3%A7%C3%A3o&descAlignY=58&descSize=18" width="100%" alt="Luis Gustavo Freire - SysAdmin, Infraestrutura e Automação"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=230&section=header&text=Luis%20Freire&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=SysAdmin%20%7C%20Infraestrutura%20%7C%20Automa%C3%A7%C3%A3o&descAlignY=62&descSize=20" width="100%" alt="Luis Freire - SysAdmin, Infraestrutura e Automação"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C9CD6&center=true&vCenter=true&width=560&lines=SysAdmin+em+um+FIDC+(Grupo+RDF);Infraestrutura+%7C+Redes+%7C+Monitoramento;Automatizo+processos+com+Python+e+Power+Automate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=45&lines=%24+whoami+%E2%86%92+Luis+Freire;Infraestrutura+%7C+Redes+%7C+Monitoramento;Automatizo+processos+com+Python+e+Power+Automate;Observabilidade%3A+se+n%C3%A3o+%C3%A9+medido%2C+n%C3%A3o+%C3%A9+controlado" alt="Animação de texto" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ## 👋 Sobre mim
 
-SysAdmin no Grupo RDF (FIDC), em Canoas/RS. Cuido de infraestrutura, suporte interno e externo, e automatizo processos com o que tenho à mão.
+SysAdmin com foco em infraestrutura, redes e monitoramento, no setor financeiro. Suporte interno e externo, e automação de processos com o que tenho à mão.
 Formado em **ADS (La Salle)**, pós em **Governança de TI, Segurança Digital e Gestão de Dados**.
 
 ## 🛠️ Stack
