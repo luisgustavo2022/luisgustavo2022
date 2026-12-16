@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Luis Freire - SysAdmin, Infraestrutura e Automação">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0507"/><stop offset=".5" stop-color="#1a0a0d"/><stop offset="1" stop-color="#05070a"/></linearGradient>
+<radialGradient id="oA"><stop offset="0" stop-color="#ff2b2b" stop-opacity=".85"/><stop offset="1" stop-color="#ff2b2b" stop-opacity="0"/></radialGradient>
+<radialGradient id="oB"><stop offset="0" stop-color="#38bdf8" stop-opacity=".7"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<radialGradient id="oC"><stop offset="0" stop-color="#fb923c" stop-opacity=".65"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+<radialGradient id="oD"><stop offset="0" stop-color="#9ca3af" stop-opacity=".55"/><stop offset="1" stop-color="#9ca3af" stop-opacity="0"/></radialGradient>
+<radialGradient id="eye"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ff5a5a"/><stop offset="1" stop-color="#7a0000" stop-opacity="0"/></radialGradient>
+<filter id="ob" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="36"/></filter>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".4" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2b2b"/><stop offset=".33" stop-color="#e5e7eb"/><stop offset=".66" stop-color="#fb923c"/><stop offset="1" stop-color="#38bdf8"/><animate attributeName="x1" values="0;-1;0" dur="14s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="14s" repeatCount="indefinite"/></linearGradient>
+<filter id="gr"><feTurbulence baseFrequency="1.4" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0"/></filter>
+<filter id="dr" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="20"/><feOffset dy="14"/><feComponentTransfer><feFuncA type="linear" slope=".6"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".25"/></pattern>
+</defs>
+<style>text{font-family:'Courier New',Consolas,monospace}.ring{transform-origin:186px 92px;animation:r 10s linear infinite}@keyframes r{to{transform:rotate(360deg)}}.pu{transform-origin:186px 92px;animation:p 2s ease-in-out infinite}@keyframes p{0%,100%{transform:scale(.8);opacity:.7}50%{transform:scale(1.15);opacity:1}}.bl{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}.g1{fill:#ff2b2b;animation:g1 5s steps(1) infinite}.g2{fill:#22d3ee;animation:g2 5s steps(1) infinite}@keyframes g1{0%,88%,100%{transform:translate(0,0)}89%{transform:translate(-4px,1px)}91%{transform:translate(3px,-1px)}93%{transform:translate(0,0)}}@keyframes g2{0%,88%,100%{transform:translate(0,0)}89%{transform:translate(4px,-1px)}91%{transform:translate(-3px,1px)}93%{transform:translate(0,0)}}</style>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<g filter="url(#ob)">
+<circle cx="180" cy="120" r="160" fill="url(#oA)"><animate attributeName="cx" values="180;280;180" dur="18s" repeatCount="indefinite"/><animate attributeName="cy" values="120;90;120" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="980" cy="320" r="180" fill="url(#oB)"><animate attributeName="cx" values="980;860;980" dur="20s" repeatCount="indefinite"/><animate attributeName="cy" values="320;280;320" dur="16s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="260" r="140" fill="url(#oC)"><animate attributeName="cy" values="260;200;260" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="380" r="130" fill="url(#oD)"><animate attributeName="cx" values="380;480;380" dur="22s" repeatCount="indefinite"/></circle>
+</g>
+<g filter="url(#dr)"><rect x="80" y="70" width="1040" height="280" rx="32" fill="url(#gl)"/><rect x="80" y="70" width="1040" height="280" rx="32" fill="none" stroke="url(#edge)" stroke-width="1.4"/></g>
+<rect x="80" y="70" width="1040" height="280" rx="32" filter="url(#gr)"/>
+<rect x="80" y="70" width="1040" height="280" rx="32" fill="url(#scan)"/>
+<g class="ring"><circle cx="186" cy="92" r="14" fill="none" stroke="#ff2b2b" stroke-width="1" stroke-dasharray="5 4"/></g>
+<circle class="pu" cx="186" cy="92" r="9" fill="url(#eye)"/><circle cx="186" cy="92" r="2.5" fill="#fff"/>
+<text x="1090" y="96" text-anchor="end" font-size="11" fill="#ff2b2b" letter-spacing="3"><tspan class="bl">●</tspan> SISTEMA ONLINE</text>
+<g transform="translate(120,118)">
+<text font-size="13" fill="#ff6b6b" letter-spacing="4">— UNIDADE DE AUTOMAÇÃO</text>
+<g font-size="62" font-weight="700" letter-spacing="3"><text class="g2" y="62">LUIS FREIRE</text><text class="g1" y="62">LUIS FREIRE</text><text y="62" fill="#fff">LUIS FREIRE</text></g>
+<text y="96" font-size="16" fill="#d1d5db">SysAdmin · infraestrutura, redes e automação</text>
+<line x1="0" y1="122" x2="60" y2="122" stroke="#ff2b2b" stroke-width="2"/>
+<text y="158" font-size="14" fill="#d1d5db">Atuo em <tspan fill="#fff">setor financeiro</tspan> · Canoas, RS.</text>
+<text y="180" font-size="14" fill="#d1d5db">Foco: <tspan fill="#fff">monitoramento, redes e automação de processos.</tspan></text>
+<text y="202" font-size="14" fill="#9ca3af">&gt; tarefa manual detectada... automatizando <tspan class="bl" fill="#ff2b2b">█</tspan></text>
+</g>
+<g transform="translate(770,108)">
+<rect width="320" height="200" rx="20" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".18" stroke-width=".6"/>
+<text x="20" y="32" font-size="10" fill="#ff6b6b" letter-spacing="3">— MISSÕES</text>
+<g font-size="13" fill="#f3f4f6"><text x="20" y="60">01 · Scripts-Zabbix</text><text x="20" y="84">02 · Gerador de Certificados TETO</text><text x="20" y="108">03 · SSAG</text></g>
+<line x1="20" y1="124" x2="300" y2="124" stroke="#fff" stroke-opacity=".15"/>
+<text x="20" y="148" font-size="10" fill="#ff6b6b" letter-spacing="3">— CANAIS</text>
+<g font-size="11" fill="#d1d5db"><text x="20" y="172">github.com/luisgustavo2022</text><text x="20" y="190">in/luis-gustavo-ferreira-freire</text></g>
+</g>
+<g transform="translate(120,388)" font-size="10" letter-spacing="3" fill="#f3f4f6" opacity=".7"><text>SYSADMIN · INFRAESTRUTURA · AUTOMAÇÃO · 2026</text></g>
+</svg>
