@@ -5,7 +5,7 @@ SysAdmin em um FIDC (Grupo RDF), Canoas/RS. Cuido de infraestrutura, suporte int
 ## Sobre mim
 - Administração de ambiente Microsoft 365 / Active Directory e virtualização com Proxmox
 - Monitoramento com Zabbix e Grafana; chamados com GLPI
-- Redes com pfSense e UniFi (certificado Ubiquiti)
+- Redes com pfSense, UniFi e MikroTik (certificações Ubiquiti e MikroTik)
 - Automação de processos com Python, PowerShell, Bash e Power Automate
 - Formado em ADS (La Salle); pós em Governança de TI, Segurança Digital e Gestão de Dados; ITIL 4 Foundation
 
