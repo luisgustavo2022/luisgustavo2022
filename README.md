@@ -1,7 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/luisgustavo2022/luisgustavo2022/principal/assets/banner.svg" width="100%" alt="Luis Freire - SysAdmin, Infraestrutura e Automação"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=22&duration=3200&pause=900&color=FF2B2B&background=0A0A0C&center=true&vCenter=true&width=700&height=50&lines=%3E+tarefa+manual+detectada...;%3E+automatizando...;%3E+infraestrutura+monitorada+24%2F7;%3E+as+m%C3%A1quinas+cuidam+do+trabalho+repetitivo" alt="Animação de terminal"/>
+<img src="https://raw.githubusercontent.com/luisgustavo2022/luisgustavo2022/principal/assets/glass-hero.svg" width="100%" alt="Luis Freire - SysAdmin, Infraestrutura e Automação"/>
 
 <img src="https://img.shields.io/badge/LOCAL-Canoas%2C%20RS-ff2b2b?style=for-the-badge&labelColor=0a0a0c" alt="Canoas, RS"/>
 <img src="https://img.shields.io/badge/ITIL%204-Foundation-ff2b2b?style=for-the-badge&labelColor=0a0a0c" alt="ITIL 4 Foundation"/>
