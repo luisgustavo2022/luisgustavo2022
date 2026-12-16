@@ -62,7 +62,6 @@ Formado em **ADS (La Salle)**, pós em **Governança de TI, Segurança Digital e
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisgustavo2022&layout=compact&theme=tokyonight&hide_border=true&langs_count=5" alt="Linguagens mais usadas" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=luisgustavo2022&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="Estatísticas do GitHub" height="150"/>
 </p>
 
 ## 📫 Contato
